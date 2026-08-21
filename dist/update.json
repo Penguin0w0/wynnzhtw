@@ -1,0 +1,14 @@
+{
+  "__note": "WynnZhTW 自動更新清單。由 tools/make_manifest.py 產生，不要手改。",
+  "generated": "2026-08-21 09:45 UTC",
+  "corpus": {
+    "rev": "6cdc360c",
+    "url": "https://raw.githubusercontent.com/Penguin0w0/wynnzhtw/main/dist/zh_tw.json",
+    "sha256": "6cdc360c68bbdd66c18ab0a354ffb0f8be5539c6794a6f47b6be6fbf905c2e92"
+  },
+  "phrases": {
+    "rev": "49d8e37e",
+    "url": "https://raw.githubusercontent.com/Penguin0w0/wynnzhtw/main/dist/phrases.json",
+    "sha256": "49d8e37eae9f277318479ee73bb09bb52382d7a8353dec773cc1f0c0048c7a5a"
+  }
+}
